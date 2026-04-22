@@ -1,6 +1,6 @@
 import React from 'react';
 import './Profile.css';
-import profilePhoto from './assets/sam_id_image.jpg'; // Path to your image
+import profilePhoto from '../assets/sam_id_image.jpg'; // Path to your image
 
 const Profile = () => {
   return (
