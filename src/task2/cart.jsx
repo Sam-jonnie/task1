@@ -5,7 +5,7 @@ export default function Cart({productName, spec, price, offer, displaySize, rati
   return (
     <div className="cart">
         <div className='container'>
-        <h1>{productName}</h1>
+        <h1 className=''>{productName}</h1>
         <ul>
             <li>Product name: {spec}</li>
             <li>Price: {price}</li>
