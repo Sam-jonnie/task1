@@ -1,0 +1,64 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.traffic-light{
+    width: 180px;
+    height: 350px;
+    background-color: black;
+    margin: 20px auto;
+    border-radius: 20px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+    align-items: center;
+}
+
+.container {
+    width: 50px;
+    height: 50px;
+    background-color: #333;
+    /* Off state */
+    border-radius: 50%;
+    margin: 10px;
+}
+
+.red.active {
+    background-color: red;
+}
+
+.yellow.active {
+    background-color: yellow;
+}
+
+.green.active {
+    background-color: green;
+}
+
+.controls {
+    display: flex;
+    justify-content: center;
+    gap: 13px;
+}
+
+.button {
+    border: none;
+    padding: 12px 20px;
+    border-radius: 12px;
+    color: #fff;
+    cursor: pointer;
+    font-size: 14px;
+    font-weight: 500;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+.button-next {
+    background-color: blue;
+    transition: background-color 0.3s ease;}
+
+.button-reset {
+    background-color: orange;
+    transition: background-color 0.3s ease;}
+

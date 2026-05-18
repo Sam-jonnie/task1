@@ -1,0 +1,27 @@
+.head-link {
+    color: lightgray;
+    text-decoration: none;
+    font-size: 18px;
+}
+
+@media screen {
+    
+}
+
+.active {
+    color: yellow;
+    font-weight: bold;
+    border-bottom: 2px solid white;
+}
+
+@media screen and (max-width: 768px) {
+    .head-link {
+        font-size: 7px;
+        padding: 3px;
+        display: block;
+    }
+
+    .active {
+        border-bottom: 2px solid yellow;
+    }
+}

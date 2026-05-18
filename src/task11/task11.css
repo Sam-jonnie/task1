@@ -1,0 +1,48 @@
+.homepage-title {
+    font-size: 54px;
+    font-weight: 800;
+    letter-spacing: 4px;
+    text-align: center;
+    color: #103356;
+    margin-bottom: 20px;
+    background-color: transparent;
+    text-decoration: underline;
+    margin-bottom: 40px;
+}
+
+
+.user-card1 {
+    border: none;
+    color: white;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    width: 100%;
+
+.homepage-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border: 1px solid #ddd;
+    background-color: #318ecb;
+    border-radius: 25px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2),
+            inset 0 1px 1px rgba(255, 255, 255, 0.1);
+    
+    transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+    height: 150px;
+}
+
+.home-page1 {
+    font-size: 18px;
+    font-weight: bold;
+    text-align: center;
+    color: white;
+    transition: background-color 0.3s ease;
+    cursor: pointer;
+    outline: none;
+    padding: 10px 20px;
+    cursor: pointer;
+    background-color: transparent;
+}

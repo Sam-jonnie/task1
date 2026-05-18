@@ -1,0 +1,41 @@
+.dark-mode {
+    background-color: #0C1E35;
+    color: #E0F2FE;
+    padding: 25px;
+}
+
+.light-mode {
+    background-color: white;
+    color: black;
+    padding: 25px;}
+
+.dark-heading{
+    color: #E0F2FE;
+    text-align: center;
+    padding: 15px;
+}
+
+.light-heading {
+    color: black;
+    text-align: center;
+    padding: 15px;
+}
+
+.dark-button {
+    background-color: #0C1E35;
+    color: #E0F2FE;
+    border: 2px solid #E0F2FE;
+    padding: 10px 20px;
+    cursor: pointer;
+    margin-top: 20px;
+}
+
+.light-button {
+    background-color: white;
+    color: black;
+    border: 2px solid black;
+    padding: 10px 20px;
+    cursor: pointer;
+    margin-top: 20px;
+}
+
